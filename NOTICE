@@ -1,0 +1,15 @@
+This repository builds on and integrates with:
+
+1. lean-svm (Apache License 2.0)
+   https://github.com/aeyakovenko/lean-svm
+   Pinned commit: f2dc7945dbd2af8a30c18a4a1fa6e33911d49995
+
+2. percolator-lean (Apache License 2.0)
+   https://github.com/aeyakovenko/percolator-lean
+   Pinned commit: 8504f03c9fceba94c1f2bf6dcb0d2b74b3236329
+
+fixtures/incentives_module.so (61,208 bytes, SHA-256
+f2673806f4453375fffeb4320de7bd0bf233f88a46b91967ab9697278054214e) is the
+unmodified certified IncentivesModule binary compiled from percolator-lean at
+commit 8504f03c9fceba94c1f2bf6dcb0d2b74b3236329, matching its programs.json.
+It is included here solely as an integration test fixture.
